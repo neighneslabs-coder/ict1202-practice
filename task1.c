@@ -2,8 +2,9 @@
 
 int main(void){
 
-printf("hi /n");
-printf("how are u?");
+printf("chubaka simeon byenda /n");
+printf("bachalors in infomation technology /n");
+printf("VU-BIT-2607-3658-DAY");
 
 
 
