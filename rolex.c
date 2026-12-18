@@ -34,7 +34,8 @@ int main(){
     printf("rolex order:");
     printf("\t%d", order_rolex );
     printf("\t%d",rolex_price);
-   
+
+    printf("\n--------------------------------------------------");
     printf("\nextra egg :");
     printf("\t\t%d",extra_order);
     printf("\t%d",total_extra_order);
